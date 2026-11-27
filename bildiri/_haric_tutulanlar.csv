@@ -1,0 +1,7 @@
+klasor,neden,dosya_sayisi,toplam_bayt
+bildiri1/BILDIRI_DUZELTILMIS/_analiz/cikti/data/test_full,onbellek,1,31921
+bildiri1/BILDIRI_DUZELTILMIS/_analiz/cikti/data/test_full/images,veri_seti,100,332105856
+bildiri1/BILDIRI_DUZELTILMIS/_analiz/cikti/data/test_full/labels,veri_seti,100,17550
+bildiri1/BILDIRI_DUZELTILMIS/_analiz/cikti/data/test_subset,onbellek,1,25816
+bildiri1/BILDIRI_DUZELTILMIS/_analiz/cikti/data/test_subset/images,veri_seti,83,278942342
+bildiri1/BILDIRI_DUZELTILMIS/_analiz/cikti/data/test_subset/labels,veri_seti,83,12714

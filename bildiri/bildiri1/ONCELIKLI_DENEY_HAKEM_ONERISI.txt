@@ -1,0 +1,93 @@
+ÖNCELİKLİ DENEY: AYNI ADAY HAVUZUNDA ADİL KARE SEÇİMİ KARŞILAŞTIRMASI
+=====================================================================
+
+Amaç
+-----
+Önerilen kamera hareketi telafili XAI puanının, aynı etiketleme bütçesiyle
+rastgele, belirsizlik ve çeşitlilik yöntemlerinden daha yararlı kareler
+seçip seçmediğini sınamak. Bu deney, mevcut bildirinin en önemli açık
+sorusuna doğrudan yanıt verir.
+
+ÖNEMLİ AYRIM: Aşağıdaki çalışma öneridir; henüz yapılmış bir deney veya
+elde edilmiş yeni bir başarı sonucu olarak okunmamalıdır.
+
+Mevcut kanıt neden yeterli değil?
+-----------------------------
+Mevcut XAI ve rastgele kolları farklı aday havuzlarından seçildi. Eklenen
+100 XAI karesinde 529 insan ve sıfır taşıt; rastgele kolda 374 insan ve
+38 taşıt etiketi var. Rastgele kola eklenen beş kare, test veya doğrulama
+karelerinin zamansal komşusu. Bu nedenle mevcut mAP farkı seçim kuralına
+atfedilemez. Eski rastgele kol yeni deneyde kontrol olarak kullanılmamalı.
+
+Deney kolları
+-------------
+
+  Kol  Seçim kuralı                 Yanıtladığı soru
+  ---  --------------------------  --------------------------------------
+   A   Rastgele                    Herhangi 100 kare ne sağlar?
+   B   Belirsizlik                 Zor tahminler daha yararlı mı?
+   C   Çeşitlilik                  Farklı sahneleri kapsamak yeterli mi?
+   D   Basit zamansal değişim      XAI haritası gerekli mi?
+   E   Hareket telafili XAI        Önerilen sinyal ek yarar sağlıyor mu?
+
+D kolu kritik: E, A-C'yi geçse bile D ile aynı sonucu verirse XAI
+bileşeninin özgün katkısı gösterilmiş olmaz. D için örneğin kamera
+hizalamasından sonra nesne çevresindeki basit görüntü farkı kullanılabilir;
+ölçü deney başlamadan kesinleştirilmelidir.
+
+Adil karşılaştırmanın sabitleri
+------------------------------
+
+  Öğe                    Bütün kollarda uygulanacak kural
+  ---------------------  ----------------------------------------------
+  Aday havuzu            Aynı etiketsiz videolar ve aynı uygun kareler
+  Başlangıç modeli       Aynı eğitilmiş ağırlıklar ve aynı sınıf tanımı
+  Etiketleme bütçesi     Önce eşit kare sayısı; ayrıca gerçek süre ölçümü
+  Zamansal dışlama       Test/doğrulama komşuları tüm kollardan çıkarılır
+  Kare aralığı           Aynı minimum aralık veya aynı kısıtsız protokol
+  Etiketleme             Aynı kılavuz, tüm görünür sınıflar, kalite denetimi
+  Yeniden eğitim         Eşit ayarlar, adım bütçesi ve eşleştirilmiş tohumlar
+  Test                   Eğitim uçuşlarından bağımsız, önceden ayrılmış
+                         videolar; test sonuçlarıyla yöntem ayarı yapılmaz
+
+Uygulama sırası
+--------------
+1. Önce bağımsız video/test ayrımını ve zamansal tamponu dondurun.
+2. Ortak etiketsiz havuzu oluşturup sızıntı ve yakın kopyaları denetleyin.
+3. Beş seçim kuralını ve parametrelerini test sonuçlarını görmeden yazın.
+4. Her kolla aynı sayıda kare seçin; tüm görünür insan ve taşıtları
+   aynı standartla etiketleyin. Etiketleme süresini kaydedin.
+5. Aynı başlangıçtan en az üç eşleştirilmiş tohumla modelleri eğitin.
+6. Sınıf başına mAP50, mAP50-95, precision ve recall ile genel sonuçları
+   video düzeyinde raporlayın; seçim hesaplama süresini de ekleyin.
+7. Mümkünse tek bütçe yerine birkaç etiketleme bütçesinde eğrileri gösterin.
+
+Hakem açısından karar tablosu
+-----------------------------
+
+  Olası bulgu                         Savunulabilir yorum
+  ----------------------------------  -----------------------------------
+  E, A-D'yi tutarlı biçimde geçer      XAI sinyalinin ek değeri desteklenir;
+                                      dış videolar ve maliyet de incelenir.
+  E, A-C'yi geçer; D ile eşit kalır   Seçim yararlı olabilir; XAI'ye özgü
+                                      katkı gösterilmiş sayılmaz.
+  E yalnızca insan sınıfında iyidir   Sınıfa bağlı yarar ve taşıt seçimi
+                                      sorunu açıkça raporlanmalıdır.
+  E üstün gelmez                      Üstün yöntem iddiası bırakılır;
+                                      güvenilir negatif sonuç tartışılır.
+
+Benim ek önerim
+---------------
+Mevcut yöntem en az 0,80 güvenli ve eşleşebilen tespitleri puanlıyor.
+Bu kapı, dedektörün tamamen kaçırdığı veya düşük güvenle bulduğu zor
+nesneleri dışlayabilir. Ana karşılaştırmaya ek olarak, uygun havuzdan
+dışlanan kare sayısını ve insan/taşıt dağılımını raporlayın. Böylece
+başarısızlık görülürse bunun puanlama kuralından mı, aday oluşturma
+kapısından mı kaynaklandığı daha iyi anlaşılır.
+
+Öncelik kararı
+--------------
+Kaynak kısıtında önce bu kontrollü karşılaştırmaya yatırım yapın.
+Özgünlük iddiasını en çok güçlendirecek veya dürüstçe sınırlandıracak
+kanıt budur. Hareket telafisi ve diğer bileşen çıkarma deneyleri,
+bu temel protokol kurulduktan sonra yapılmalıdır.

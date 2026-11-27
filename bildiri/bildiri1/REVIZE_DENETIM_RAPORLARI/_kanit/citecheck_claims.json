@@ -1,0 +1,331 @@
+[
+ {
+  "key": "Adebayo2018",
+  "verdict": "CHECK",
+  "cited_title": "Sanity checks for saliency maps",
+  "work": {
+   "title": "Sanity Checks for Saliency Maps",
+   "year": 2018,
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/1810.03292"
+  },
+  "work_authors": [
+   "Julius Adebayo",
+   "Justin Gilmer",
+   "Michael Muelly",
+   "Ian Goodfellow",
+   "Moritz Hardt",
+   "Been Kim"
+  ],
+  "abstract": "Saliency methods have emerged as a popular tool to highlight features in an input deemed relevant for the prediction of a learned model. Several saliency methods have been proposed, often guided by visual appeal on image data. In this work, we propose an actionable methodology to evaluate what kinds of explanations a given method can and cannot provide. We find that reliance, solely, on visual assessment can be misleading. Through extensive experiments we show that some existing saliency methods are independent both of the model and of the data generating process. Consequently, methods that fail the proposed tests are inadequate for tasks that are sensitive to either data or model, such as, finding outliers in the data, explaining the relationship between inputs and outputs that the model learned, and debugging the model. We interpret our findings through an analogy with edge detection in images, a technique that requires neither training data nor model. Theory in the case of a linear model and a single-layer convolutional neural network supports our experimental findings.",
+  "abstract_source": "arXiv",
+  "contexts": [
+   {
+    "file": "paper.md",
+    "line": 24,
+    "sentence": "An occlusion-sensitivity map measures how a chosen detector score changes when image regions are replaced. [@Adebayo2018] showed why visual saliency alone cannot establish explanation fidelity."
+   }
+  ]
+ },
+ {
+  "key": "Bengar2019",
+  "verdict": "VERIFIED",
+  "cited_title": "Temporal coherence for active learning in videos",
+  "work": {
+   "title": "Temporal Coherence for Active Learning in Videos",
+   "year": 2019,
+   "venue": "2019 IEEE/CVF International Conference on Computer Vision Workshop (ICCVW)",
+   "url": "https://doi.org/10.1109/iccvw.2019.00120"
+  },
+  "work_authors": [
+   "Javad Zolfaghari Bengar",
+   "Abel Gonzalez-Garcia",
+   "Gabriel Villalonga",
+   "Bogdan Raducanu",
+   "Hamed Habibi Aghdam",
+   "Mikhail Mozerov"
+  ],
+  "abstract": "Autonomous driving systems require huge amounts of data to train. Manual annotation of this data is time-consuming and prohibitively expensive since it involves human resources. Therefore, active learning emerged as an alternative to ease this effort and to make data annotation more manageable. In this paper, we introduce a novel active learning approach for object detection in videos by exploiting temporal coherence. Our active learning criterion is based on the estimated number of errors in terms of false positives and false negatives. The detections obtained by the object detector are used to define the nodes of a graph and tracked forward and backward to temporally link the nodes. Minimizing an energy function defined on this graphical model provides estimates of both false positives and false negatives. Additionally, we introduce a synthetic video dataset, called SYNTHIA-AL, specially designed to evaluate active learning for video object detection in road scenes. Finally, we show that our approach outperforms active learning baselines tested on two datasets.",
+  "abstract_source": "OpenAlex",
+  "contexts": [
+   {
+    "file": "paper.md",
+    "line": 17,
+    "sentence": "Their results concern their own benchmarks; they do not validate the particular temporal explanation signal evaluated here. [@Bengar2019] used temporal coherence and tracked detections to estimate errors for active learning in videos; our pilot instead ranks temporal changes in detector occlusion-sensitivity maps and does not replicate their error-based baseline."
+   }
+  ]
+ },
+ {
+  "key": "Fischler1981",
+  "verdict": "VERIFIED",
+  "cited_title": "Random sample consensus: A paradigm for model fitting with applications to image analysis and automated cartography",
+  "work": {
+   "title": "Random sample consensus: a paradigm for model fitting with applications to image analysis and automated cartography",
+   "year": 1981,
+   "venue": "CACM",
+   "url": "https://www.semanticscholar.org/paper/278c9a78d4505cfaf6b709df364dbd1206a017c1"
+  },
+  "work_authors": [
+   "M. Fischler",
+   "R. Bolles"
+  ],
+  "abstract": "A new paradigm, Random Sample Consensus (RANSAC), for fitting a model to experimental data is introduced. RANSAC is capable of interpreting/smoothing data containing a significant percentage of gross errors, and is thus ideally suited for applications in automated image analysis where interpretation is based on the data provided by error-prone feature detectors. A major portion of this paper describes the application of RANSAC to the Location Determination Problem (LDP): Given an image depicting a set of landmarks with known locations, determine that point in space from which the image was obtained. In response to a RANSAC requirement, new results are derived on the minimum number of landmarks needed to obtain a solution, and algorithms are presented for computing these minimum-landmark solutions in closed form. These results provide the basis for an automatic system that can solve the LDP under difficult viewing",
+  "abstract_source": "OpenAlex",
+  "contexts": [
+   {
+    "file": "paper.md",
+    "line": 28,
+    "sentence": "For camera-motion compensation, ORB features were matched between nearby frames [@Rublee2011], and a robust homography was estimated with RANSAC [@Fischler1981]."
+   }
+  ]
+ },
+ {
+  "key": "Jocher2024",
+  "verdict": "CHECK",
+  "cited_title": "Ultralytics YOLO11 (Version 11.0.0) [Computer software]",
+  "work": null,
+  "work_authors": [],
+  "abstract": "",
+  "abstract_source": "",
+  "contexts": [
+   {
+    "file": "paper.md",
+    "line": 26,
+    "sentence": "Detector and Perturbation-Based Sensitivity The experiments used the compact YOLO11n detector with two classes, person and vehicle, initialized from pretrained weights and trained using the Ultralytics implementation [@Jocher2024]."
+   }
+  ]
+ },
+ {
+  "key": "Petsiuk2018",
+  "verdict": "VERIFIED",
+  "cited_title": "RISE: Randomized input sampling for explanation of black-box models",
+  "work": {
+   "title": "RISE: Randomized Input Sampling for Explanation of Black-box Models",
+   "year": 2018,
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/1806.07421"
+  },
+  "work_authors": [
+   "Vitali Petsiuk",
+   "Abir Das",
+   "Kate Saenko"
+  ],
+  "abstract": "Deep neural networks are being used increasingly to automate data analysis and decision making, yet their decision-making process is largely unclear and is difficult to explain to the end users. In this paper, we address the problem of Explainable AI for deep neural networks that take images as input and output a class probability. We propose an approach called RISE that generates an importance map indicating how salient each pixel is for the model's prediction. In contrast to white-box approaches that estimate pixel importance using gradients or other internal network state, RISE works on black-box models. It estimates importance empirically by probing the model with randomly masked versions of the input image and obtaining the corresponding outputs. We compare our approach to state-of-the-art importance extraction methods using both an automatic deletion/insertion metric and a pointing metric based on human-annotated object segments. Extensive experiments on several benchmark datasets show that our approach matches or exceeds the performance of other methods, including white-box approaches. Project page: http://cs-people.bu.edu/vpetsiuk/rise/",
+  "abstract_source": "arXiv",
+  "contexts": [
+   {
+    "file": "paper.md",
+    "line": 27,
+    "sentence": "Perturbation-based explanations have established precedents in convolutional-network visualization [@Zeiler2014] and randomized-input methods [@Petsiuk2018]."
+   }
+  ]
+ },
+ {
+  "key": "Petsiuk2021",
+  "verdict": "VERIFIED",
+  "cited_title": "Black-box explanation of object detectors via saliency maps",
+  "work": {
+   "title": "Black-box Explanation of Object Detectors via Saliency Maps",
+   "year": 2021,
+   "venue": "2021 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "url": "https://doi.org/10.1109/cvpr46437.2021.01128"
+  },
+  "work_authors": [
+   "Vitali Petsiuk",
+   "Rajiv Jain",
+   "Varun Manjunatha",
+   "Vlad I. Morariu",
+   "Ashutosh Mehra",
+   "Vicente Ordonez"
+  ],
+  "abstract": "We propose D-RISE, a method for generating visual explanations for the predictions of object detectors. Utilizing the proposed similarity metric that accounts for both localization and categorization aspects of object detection allows our method to produce saliency maps that show image areas that most affect the prediction. D-RISE can be considered \"black-box\" in the software testing sense, as it only needs access to the inputs and outputs of an object detector. Compared to gradient-based methods, D-RISE is more general and agnostic to the particular type of object detector being tested, and does not need knowledge of the inner workings of the model. We show that D-RISE can be easily applied to different object detectors including one-stage detectors such as YOLOv3 and two-stage detectors such as Faster-RCNN. We present a detailed analysis of the generated visual explanations to highlight the utilization of context and possible biases learned by object detectors.",
+  "abstract_source": "OpenAlex",
+  "contexts": [
+   {
+    "file": "paper.md",
+    "line": 27,
+    "sentence": "D-RISE extends black-box explanation ideas to object detector predictions, including localization and class agreement [@Petsiuk2021]."
+   }
+  ]
+ },
+ {
+  "key": "Rublee2011",
+  "verdict": "VERIFIED",
+  "cited_title": "ORB: An efficient alternative to SIFT or SURF",
+  "work": {
+   "title": "ORB: An efficient alternative to SIFT or SURF",
+   "year": 2011,
+   "venue": "2011 International Conference on Computer Vision",
+   "url": "https://doi.org/10.1109/ICCV.2011.6126544"
+  },
+  "work_authors": [
+   "Ethan Rublee",
+   "Vincent Rabaud",
+   "Kurt Konolige",
+   "Gary Bradski"
+  ],
+  "abstract": "Feature matching is at the base of many computer vision problems, such as object recognition or structure from motion. Current methods rely on costly descriptors for detection and matching. In this paper, we propose a very fast binary descriptor based on BRIEF, called ORB, which is rotation invariant and resistant to noise. We demonstrate through experiments how ORB is at two orders of magnitude faster than SIFT, while performing as well in many situations. The efficiency is tested on several real-world applications, including object detection and patch-tracking on a smart phone.",
+  "abstract_source": "OpenAlex",
+  "contexts": [
+   {
+    "file": "paper.md",
+    "line": 28,
+    "sentence": "For camera-motion compensation, ORB features were matched between nearby frames [@Rublee2011], and a robust homography was estimated with RANSAC [@Fischler1981]."
+   }
+  ]
+ },
+ {
+  "key": "Selvaraju2017",
+  "verdict": "VERIFIED",
+  "cited_title": "Grad-CAM: Visual explanations from deep networks via gradient-based localization",
+  "work": {
+   "title": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization",
+   "year": 2017,
+   "venue": "2017 IEEE International Conference on Computer Vision (ICCV)",
+   "url": "https://doi.org/10.1109/ICCV.2017.74"
+  },
+  "work_authors": [
+   "Ramprasaath R. Selvaraju",
+   "Michael Cogswell",
+   "Abhishek Das",
+   "Ramakrishna Vedantam",
+   "Devi Parikh",
+   "Dhruv Batra"
+  ],
+  "abstract": "We propose a technique for producing `visual explanations' for decisions from a large class of Convolutional Neural Network (CNN)-based models, making them more transparent. Our approach - Gradient-weighted Class Activation Mapping (Grad-CAM), uses the gradients of any target concept (say logits for `dog' or even a caption), flowing into the final convolutional layer to produce a coarse localization map highlighting the important regions in the image for predicting the concept. Unlike previous approaches, Grad- CAM is applicable to a wide variety of CNN model-families: (1) CNNs with fully-connected layers (e.g. VGG), (2) CNNs used for structured outputs (e.g. captioning), (3) CNNs used in tasks with multi-modal inputs (e.g. visual question answering) or reinforcement learning, without architectural changes or re-training. We combine Grad-CAM with existing fine-grained visualizations to create a high-resolution class-discriminative visualization, Guided Grad-CAM, and apply it to image classification, image captioning, and visual question answering (VQA) models, including ResNet-based architectures. In the context of image classification models, our visualizations (a) lend insights into failure modes of these models (showing that seemingly unreasonable predictions have reasonable explanations), (b) outperform previous methods on the ILSVRC-15 weakly-supervised localization task, (c) are more faithful to the underlying model, and (d) help achieve model generalization by identifying dataset bias. For image captioning and VQA, our visualizations show even non-attention based models can localize inputs. Finally, we design and conduct human studies to measure if Grad-CAM explanations help users establish appropriate trust in predictions from deep networks and show that Grad-CAM helps untrained users successfully discern a `stronger' deep network from a `weaker' one even when both make identical predictions. Our code is available at https: //github.com/ramprs/grad-cam/ along with a demo on CloudCV [2] and video at youtu.be/COjUB9Izk6E.",
+  "abstract_source": "OpenAlex",
+  "contexts": [
+   {
+    "file": "paper.md",
+    "line": 27,
+    "sentence": "Gradient-based localization approaches such as Grad-CAM [@Selvaraju2017] also produce visual explanations, but our maps are calculated by perturbing image regions and rerunning the detector."
+   }
+  ]
+ },
+ {
+  "key": "Sener2018",
+  "verdict": "VERIFIED",
+  "cited_title": "Active learning for convolutional neural networks: A core-set approach",
+  "work": {
+   "title": "Active Learning for Convolutional Neural Networks: A Core-Set Approach",
+   "year": 2017,
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/1708.00489"
+  },
+  "work_authors": [
+   "Ozan Sener",
+   "Silvio Savarese"
+  ],
+  "abstract": "Convolutional neural networks (CNNs) have been successfully applied to many recognition and learning tasks using a universal recipe; training a deep model on a very large dataset of supervised examples. However, this approach is rather restrictive in practice since collecting a large set of labeled images is very expensive. One way to ease this problem is coming up with smart ways for choosing images to be labelled from a very large collection (ie. active learning). Our empirical study suggests that many of the active learning heuristics in the literature are not effective when applied to CNNs in batch setting. Inspired by these limitations, we define the problem of active learning as core-set selection, ie. choosing set of points such that a model learned over the selected subset is competitive for the remaining data points. We further present a theoretical result characterizing the performance of any selected subset using the geometry of the datapoints. As an active learning algorithm, we choose the subset which is expected to yield best result according to our characterization. Our experiments show that the proposed method significantly outperforms existing approaches in image classification experiments by a large margin.",
+  "abstract_source": "arXiv",
+  "contexts": [
+   {
+    "file": "paper.md",
+    "line": 17,
+    "sentence": "Selection strategies include uncertainty and diversity-based sampling; [@Sener2018] formulated a core-set perspective for convolutional networks."
+   }
+  ]
+ },
+ {
+  "key": "Settles2009",
+  "verdict": "VERIFIED",
+  "cited_title": "Active learning literature survey",
+  "work": {
+   "title": "Active Learning Literature Survey",
+   "year": 2009,
+   "venue": "",
+   "url": "https://www.semanticscholar.org/paper/818826f356444f3daa3447755bf63f171f39ec47"
+  },
+  "work_authors": [
+   "Burr Settles"
+  ],
+  "abstract": "",
+  "abstract_source": "Semantic Scholar",
+  "contexts": [
+   {
+    "file": "paper.md",
+    "line": 17,
+    "sentence": "Active learning seeks to allocate labeling effort to selected examples instead of annotating every available sample [@Settles2009]."
+   }
+  ]
+ },
+ {
+  "key": "Yamani2024",
+  "verdict": "VERIFIED",
+  "cited_title": "Active learning for single-stage object detection in UAV images",
+  "work": {
+   "title": "Active Learning for Single-Stage Object Detection in UAV Images",
+   "year": 2024,
+   "venue": "2024 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
+   "url": "https://doi.org/10.1109/wacv57701.2024.00187"
+  },
+  "work_authors": [
+   "Asma Yamani",
+   "Albandari Alyami",
+   "Hamzah Luqman",
+   "Bernard Ghanem",
+   "Silvio Giancola"
+  ],
+  "abstract": "Unmanned aerial vehicles (UAVs) are widely used for image acquisition in various applications, and object detection is a crucial task for UAV imagery analysis. However, training accurate object detectors requires a large amount of annotated data, which can be expensive and time-consuming. To address this issue, we propose an active learning framework for single-stage object detectors in UAV images. First, we introduce Diverse Uncertainty Aggregation (DUA), a novel uncertainty aggregation method that aims to select images with a more diverse variety of object classes with high uncertainties. Second, we address the problem of class imbalance by adjusting the uncertainty calculation based on the performance of each class. Third, we illustrate how reducing the number of images for labeling does not necessarily lead to a lower labeling cost. Evaluation of our approach on a common UAV dataset shows that we can perform similarly (within 0.02 0.5mAP) to using the whole dataset while using only 25% of the images and 32% of the labeled objects. It also outperforms Random Selection and some other aggregation methods. Evaluation on VOC2012 show also consistent results utilizing only 25% of the labeling cost to reach a performance within 0.1 0.5mAP of using the whole dataset. Our results suggest that our proposed active learning framework can effectively reduce the annotation cost while improving the performance of singlestage object detectors in UAV image settings. The code is available on: https://github.com/asmayamani/DUA",
+  "abstract_source": "OpenAlex",
+  "contexts": [
+   {
+    "file": "paper.md",
+    "line": 17,
+    "sentence": "In drone-based single-stage detection, [@Yamani2024] examined class-diverse uncertainty aggregation and annotation cost."
+   }
+  ]
+ },
+ {
+  "key": "Zeiler2014",
+  "verdict": "VERIFIED",
+  "cited_title": "Visualizing and understanding convolutional networks",
+  "work": {
+   "title": "Visualizing and Understanding Convolutional Networks",
+   "year": 2014,
+   "venue": "Lecture Notes in Computer Science",
+   "url": "https://doi.org/10.1007/978-3-319-10590-1_53"
+  },
+  "work_authors": [
+   "Matthew D. Zeiler",
+   "Rob Fergus"
+  ],
+  "abstract": "",
+  "abstract_source": "OpenAlex",
+  "contexts": [
+   {
+    "file": "paper.md",
+    "line": 27,
+    "sentence": "Perturbation-based explanations have established precedents in convolutional-network visualization [@Zeiler2014] and randomized-input methods [@Petsiuk2018]."
+   }
+  ]
+ },
+ {
+  "key": "Zhu2019",
+  "verdict": "VERIFIED",
+  "cited_title": "VisDrone-VDT2018: The Vision Meets Drone Video Detection and Tracking Challenge Results",
+  "work": {
+   "title": "VisDrone-VDT2018: The Vision Meets Drone Video Detection and Tracking Challenge Results",
+   "year": 2019,
+   "venue": "Lecture Notes in Computer Science",
+   "url": "https://doi.org/10.1007/978-3-030-11021-5_29"
+  },
+  "work_authors": [
+   "Pengfei Zhu",
+   "Longyin Wen",
+   "Dawei Du",
+   "Xiao Bian",
+   "Haibin Ling",
+   "Qinghua Hu"
+  ],
+  "abstract": "",
+  "abstract_source": "OpenAlex",
+  "contexts": [
+   {
+    "file": "paper.md",
+    "line": 19,
+    "sentence": "Drone detection benchmarks illustrate the difficulty of detecting small objects amid viewpoint changes and motion [@Zhu2019]."
+   }
+  ]
+ }
+]

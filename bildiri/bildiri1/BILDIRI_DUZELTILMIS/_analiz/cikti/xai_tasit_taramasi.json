@@ -1,0 +1,12 @@
+{
+ "Baseline_100": {
+  "images": 100,
+  "images_with_vehicle_conf_ge_0.5": 0,
+  "detail": {}
+ },
+ "Random_200": {
+  "images": 100,
+  "images_with_vehicle_conf_ge_0.5": 0,
+  "detail": {}
+ }
+}

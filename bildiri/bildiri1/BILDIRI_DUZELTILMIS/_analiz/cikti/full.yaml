@@ -1,0 +1,8 @@
+path: C:/Users/Talha Eser/Downloads/bildiri/bildiri1/BILDIRI_DUZELTILMIS/_analiz/cikti/data/test_full
+train: images
+val: images
+test: images
+nc: 2
+names:
+  0: person
+  1: vehicle

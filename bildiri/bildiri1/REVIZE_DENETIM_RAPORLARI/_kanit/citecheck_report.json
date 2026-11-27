@@ -1,0 +1,557 @@
+{
+  "version": "0.4.1",
+  "inputs": [
+    "refs.json"
+  ],
+  "duplicates": [],
+  "results": [
+    {
+      "key": "Adebayo2018",
+      "verdict": "CHECK",
+      "issues": [
+        "given name differs from the record: J. Muelly (record: Michael Muelly)"
+      ],
+      "notes": [],
+      "match": {
+        "source": "arXiv",
+        "title": "Sanity Checks for Saliency Maps",
+        "authors": [
+          "Julius Adebayo",
+          "Justin Gilmer",
+          "Michael Muelly",
+          "Ian Goodfellow",
+          "Moritz Hardt",
+          "Been Kim"
+        ],
+        "year": 2018,
+        "venue": "arXiv",
+        "doi": "",
+        "arxiv": "1810.03292",
+        "url": "https://arxiv.org/abs/1810.03292",
+        "notices": [],
+        "title_sim": 1.0,
+        "author_share": 1.0
+      },
+      "cited": {
+        "type": "json",
+        "title": "Sanity checks for saliency maps",
+        "authors": [
+          "J. Adebayo",
+          "J. Gilmer",
+          "J. Muelly",
+          "I. Goodfellow",
+          "M. Hardt",
+          "B. Kim"
+        ],
+        "year": 2018,
+        "doi": "",
+        "arxiv": "",
+        "url": "https://papers.nips.cc/paper/2018/hash/294a8ed24b1ad22ec2e7efea049b8737-Abstract.html"
+      },
+      "id_unchecked": false
+    },
+    {
+      "key": "Bengar2019",
+      "verdict": "VERIFIED",
+      "issues": [],
+      "notes": [],
+      "match": {
+        "source": "Crossref",
+        "title": "Temporal Coherence for Active Learning in Videos",
+        "authors": [
+          "Javad Zolfaghari Bengar",
+          "Abel Gonzalez-Garcia",
+          "Gabriel Villalonga",
+          "Bogdan Raducanu",
+          "Hamed Habibi Aghdam",
+          "Mikhail Mozerov",
+          "Antonio M. Lopez",
+          "Joost van de Weijer"
+        ],
+        "year": 2019,
+        "venue": "2019 IEEE/CVF International Conference on Computer Vision Workshop (ICCVW)",
+        "doi": "10.1109/iccvw.2019.00120",
+        "arxiv": "",
+        "url": "https://doi.org/10.1109/iccvw.2019.00120",
+        "notices": [],
+        "title_sim": 1.0,
+        "author_share": 1.0
+      },
+      "cited": {
+        "type": "json",
+        "title": "Temporal coherence for active learning in videos",
+        "authors": [
+          "J. Z. Bengar",
+          "A. Gonzalez-Garcia",
+          "G. Villalonga",
+          "B. Raducanu",
+          "H. Habibi Aghdam",
+          "M. Mozerov",
+          "A. M. Lopez",
+          "J. van de Weijer"
+        ],
+        "year": 2019,
+        "doi": "",
+        "arxiv": "",
+        "url": "https://openaccess.thecvf.com/content_ICCVW_2019/html/CVRSUAD/Bengar_Temporal_Coherence_for_Active_Learning_in_Videos_ICCVW_2019_paper.html"
+      },
+      "id_unchecked": false
+    },
+    {
+      "key": "Fischler1981",
+      "verdict": "VERIFIED",
+      "issues": [],
+      "notes": [],
+      "match": {
+        "source": "Semantic Scholar",
+        "title": "Random sample consensus: a paradigm for model fitting with applications to image analysis and automated cartography",
+        "authors": [
+          "M. Fischler",
+          "R. Bolles"
+        ],
+        "year": 1981,
+        "venue": "CACM",
+        "doi": "10.1145/358669.358692",
+        "arxiv": "",
+        "url": "https://www.semanticscholar.org/paper/278c9a78d4505cfaf6b709df364dbd1206a017c1",
+        "notices": [],
+        "title_sim": 1.0,
+        "author_share": 1.0
+      },
+      "cited": {
+        "type": "json",
+        "title": "Random sample consensus: A paradigm for model fitting with applications to image analysis and automated cartography",
+        "authors": [
+          "M. A. Fischler",
+          "R. C. Bolles"
+        ],
+        "year": 1981,
+        "doi": "10.1145/358669.358692",
+        "arxiv": "",
+        "url": ""
+      },
+      "id_unchecked": false
+    },
+    {
+      "key": "Jocher2024",
+      "verdict": "CHECK",
+      "issues": [
+        "not an indexed paper, but the URL is live (HTTP 200): confirm it is the cited work"
+      ],
+      "notes": [],
+      "match": null,
+      "cited": {
+        "type": "json",
+        "title": "Ultralytics YOLO11 (Version 11.0.0) [Computer software]",
+        "authors": [
+          "G. Jocher",
+          "J. Qiu"
+        ],
+        "year": 2024,
+        "doi": "",
+        "arxiv": "",
+        "url": "https://docs.ultralytics.com/models/yolo11/"
+      },
+      "id_unchecked": false
+    },
+    {
+      "key": "Petsiuk2018",
+      "verdict": "VERIFIED",
+      "issues": [],
+      "notes": [],
+      "match": {
+        "source": "arXiv",
+        "title": "RISE: Randomized Input Sampling for Explanation of Black-box Models",
+        "authors": [
+          "Vitali Petsiuk",
+          "Abir Das",
+          "Kate Saenko"
+        ],
+        "year": 2018,
+        "venue": "arXiv",
+        "doi": "",
+        "arxiv": "1806.07421",
+        "url": "https://arxiv.org/abs/1806.07421",
+        "notices": [],
+        "title_sim": 1.0,
+        "author_share": 1.0
+      },
+      "cited": {
+        "type": "json",
+        "title": "RISE: Randomized input sampling for explanation of black-box models",
+        "authors": [
+          "V. Petsiuk",
+          "A. Das",
+          "K. Saenko"
+        ],
+        "year": 2018,
+        "doi": "",
+        "arxiv": "1806.07421",
+        "url": "https://arxiv.org/abs/1806.07421"
+      },
+      "id_unchecked": false
+    },
+    {
+      "key": "Petsiuk2021",
+      "verdict": "VERIFIED",
+      "issues": [],
+      "notes": [],
+      "match": {
+        "source": "Crossref",
+        "title": "Black-box Explanation of Object Detectors via Saliency Maps",
+        "authors": [
+          "Vitali Petsiuk",
+          "Rajiv Jain",
+          "Varun Manjunatha",
+          "Vlad I. Morariu",
+          "Ashutosh Mehra",
+          "Vicente Ordonez",
+          "Kate Saenko"
+        ],
+        "year": 2021,
+        "venue": "2021 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+        "doi": "10.1109/cvpr46437.2021.01128",
+        "arxiv": "",
+        "url": "https://doi.org/10.1109/cvpr46437.2021.01128",
+        "notices": [],
+        "title_sim": 1.0,
+        "author_share": 1.0
+      },
+      "cited": {
+        "type": "json",
+        "title": "Black-box explanation of object detectors via saliency maps",
+        "authors": [
+          "V. Petsiuk",
+          "R. Jain",
+          "V. Manjunatha",
+          "V. I. Morariu",
+          "A. Mehra",
+          "V. Ordonez",
+          "K. Saenko"
+        ],
+        "year": 2021,
+        "doi": "",
+        "arxiv": "",
+        "url": "https://openaccess.thecvf.com/content/CVPR2021/html/Petsiuk_Black-Box_Explanation_of_Object_Detectors_via_Saliency_Maps_CVPR_2021_paper.html"
+      },
+      "id_unchecked": false
+    },
+    {
+      "key": "Rublee2011",
+      "verdict": "VERIFIED",
+      "issues": [],
+      "notes": [],
+      "match": {
+        "source": "DOI",
+        "title": "ORB: An efficient alternative to SIFT or SURF",
+        "authors": [
+          "Ethan Rublee",
+          "Vincent Rabaud",
+          "Kurt Konolige",
+          "Gary Bradski"
+        ],
+        "year": 2011,
+        "venue": "2011 International Conference on Computer Vision",
+        "doi": "10.1109/ICCV.2011.6126544",
+        "arxiv": "",
+        "url": "https://doi.org/10.1109/ICCV.2011.6126544",
+        "notices": [],
+        "title_sim": 1.0,
+        "author_share": 1.0
+      },
+      "cited": {
+        "type": "json",
+        "title": "ORB: An efficient alternative to SIFT or SURF",
+        "authors": [
+          "E. Rublee",
+          "V. Rabaud",
+          "K. Konolige",
+          "G. Bradski"
+        ],
+        "year": 2011,
+        "doi": "10.1109/ICCV.2011.6126544",
+        "arxiv": "",
+        "url": ""
+      },
+      "id_unchecked": false
+    },
+    {
+      "key": "Selvaraju2017",
+      "verdict": "VERIFIED",
+      "issues": [],
+      "notes": [],
+      "match": {
+        "source": "DOI",
+        "title": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization",
+        "authors": [
+          "Ramprasaath R. Selvaraju",
+          "Michael Cogswell",
+          "Abhishek Das",
+          "Ramakrishna Vedantam",
+          "Devi Parikh",
+          "Dhruv Batra"
+        ],
+        "year": 2017,
+        "venue": "2017 IEEE International Conference on Computer Vision (ICCV)",
+        "doi": "10.1109/ICCV.2017.74",
+        "arxiv": "",
+        "url": "https://doi.org/10.1109/ICCV.2017.74",
+        "notices": [],
+        "title_sim": 1.0,
+        "author_share": 1.0
+      },
+      "cited": {
+        "type": "json",
+        "title": "Grad-CAM: Visual explanations from deep networks via gradient-based localization",
+        "authors": [
+          "R. R. Selvaraju",
+          "M. Cogswell",
+          "A. Das",
+          "R. Vedantam",
+          "D. Parikh",
+          "D. Batra"
+        ],
+        "year": 2017,
+        "doi": "10.1109/ICCV.2017.74",
+        "arxiv": "",
+        "url": ""
+      },
+      "id_unchecked": false
+    },
+    {
+      "key": "Sener2018",
+      "verdict": "VERIFIED",
+      "issues": [],
+      "notes": [],
+      "match": {
+        "source": "arXiv",
+        "title": "Active Learning for Convolutional Neural Networks: A Core-Set Approach",
+        "authors": [
+          "Ozan Sener",
+          "Silvio Savarese"
+        ],
+        "year": 2017,
+        "venue": "arXiv",
+        "doi": "",
+        "arxiv": "1708.00489",
+        "url": "https://arxiv.org/abs/1708.00489",
+        "notices": [],
+        "title_sim": 1.0,
+        "author_share": 1.0
+      },
+      "cited": {
+        "type": "json",
+        "title": "Active learning for convolutional neural networks: A core-set approach",
+        "authors": [
+          "O. Sener",
+          "S. Savarese"
+        ],
+        "year": 2018,
+        "doi": "",
+        "arxiv": "",
+        "url": "https://openreview.net/forum?id=H1aIuk-RW"
+      },
+      "id_unchecked": false
+    },
+    {
+      "key": "Settles2009",
+      "verdict": "VERIFIED",
+      "issues": [],
+      "notes": [],
+      "match": {
+        "source": "Semantic Scholar",
+        "title": "Active Learning Literature Survey",
+        "authors": [
+          "Burr Settles"
+        ],
+        "year": 2009,
+        "venue": "",
+        "doi": "",
+        "arxiv": "",
+        "url": "https://www.semanticscholar.org/paper/818826f356444f3daa3447755bf63f171f39ec47",
+        "notices": [],
+        "title_sim": 1.0,
+        "author_share": 1.0
+      },
+      "cited": {
+        "type": "json",
+        "title": "Active learning literature survey",
+        "authors": [
+          "B. Settles"
+        ],
+        "year": 2009,
+        "doi": "",
+        "arxiv": "",
+        "url": "https://minds.wisconsin.edu/handle/1793/60660"
+      },
+      "id_unchecked": false
+    },
+    {
+      "key": "Yamani2024",
+      "verdict": "VERIFIED",
+      "issues": [],
+      "notes": [],
+      "match": {
+        "source": "Crossref",
+        "title": "Active Learning for Single-Stage Object Detection in UAV Images",
+        "authors": [
+          "Asma Yamani",
+          "Albandari Alyami",
+          "Hamzah Luqman",
+          "Bernard Ghanem",
+          "Silvio Giancola"
+        ],
+        "year": 2024,
+        "venue": "2024 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
+        "doi": "10.1109/wacv57701.2024.00187",
+        "arxiv": "",
+        "url": "https://doi.org/10.1109/wacv57701.2024.00187",
+        "notices": [],
+        "title_sim": 1.0,
+        "author_share": 1.0
+      },
+      "cited": {
+        "type": "json",
+        "title": "Active learning for single-stage object detection in UAV images",
+        "authors": [
+          "A. Yamani",
+          "A. Alyami",
+          "H. Luqman",
+          "B. Ghanem",
+          "S. Giancola"
+        ],
+        "year": 2024,
+        "doi": "",
+        "arxiv": "",
+        "url": "https://openaccess.thecvf.com/content/WACV2024/html/Yamani_Active_Learning_for_Single-Stage_Object_Detection_in_UAV_Images_WACV_2024_paper.html"
+      },
+      "id_unchecked": false
+    },
+    {
+      "key": "Zeiler2014",
+      "verdict": "VERIFIED",
+      "issues": [],
+      "notes": [],
+      "match": {
+        "source": "DOI",
+        "title": "Visualizing and Understanding Convolutional Networks",
+        "authors": [
+          "Matthew D. Zeiler",
+          "Rob Fergus"
+        ],
+        "year": 2014,
+        "venue": "Lecture Notes in Computer Science",
+        "doi": "10.1007/978-3-319-10590-1_53",
+        "arxiv": "",
+        "url": "https://doi.org/10.1007/978-3-319-10590-1_53",
+        "notices": [],
+        "title_sim": 1.0,
+        "author_share": 1.0
+      },
+      "cited": {
+        "type": "json",
+        "title": "Visualizing and understanding convolutional networks",
+        "authors": [
+          "M. D. Zeiler",
+          "R. Fergus"
+        ],
+        "year": 2014,
+        "doi": "10.1007/978-3-319-10590-1_53",
+        "arxiv": "",
+        "url": ""
+      },
+      "id_unchecked": false
+    },
+    {
+      "key": "Zhu2019",
+      "verdict": "VERIFIED",
+      "issues": [],
+      "notes": [],
+      "match": {
+        "source": "DOI",
+        "title": "VisDrone-VDT2018: The Vision Meets Drone Video Detection and Tracking Challenge Results",
+        "authors": [
+          "Pengfei Zhu",
+          "Longyin Wen",
+          "Dawei Du",
+          "Xiao Bian",
+          "Haibin Ling",
+          "Qinghua Hu",
+          "Haotian Wu",
+          "Qinqin Nie",
+          "Hao Cheng",
+          "Chenfeng Liu",
+          "Xiaoyu Liu",
+          "Wenya Ma",
+          "Lianjie Wang",
+          "Arne Schumann",
+          "Dan Wang",
+          "Diego Ortego",
+          "Elena Luna",
+          "Emmanouil Michail",
+          "Erik Bochinski",
+          "Feng Ni",
+          "Filiz Bunyak",
+          "Gege Zhang",
+          "Guna Seetharaman",
+          "Guorong Li",
+          "Hongyang Yu",
+          "Ioannis Kompatsiaris",
+          "Jianfei Zhao",
+          "Jie Gao",
+          "José M. Martínez",
+          "Juan C. San Miguel",
+          "Kannappan Palaniappan",
+          "Konstantinos Avgerinakis",
+          "Lars Sommer",
+          "Martin Lauer",
+          "Mengkun Liu",
+          "Noor M. Al-Shakarji",
+          "Oliver Acatay",
+          "Panagiotis Giannakeris",
+          "Qijie Zhao",
+          "Qinghua Ma",
+          "Qingming Huang",
+          "Stefanos Vrochidis",
+          "Thomas Sikora",
+          "Tobias Senst",
+          "Wei Song",
+          "Wei Tian",
+          "Wenhua Zhang",
+          "Yanyun Zhao",
+          "Yidong Bai",
+          "Yinan Wu",
+          "Yongtao Wang",
+          "Yuxuan Li",
+          "Zhaoliang Pi",
+          "Zhiming Ma"
+        ],
+        "year": 2019,
+        "venue": "Lecture Notes in Computer Science",
+        "doi": "10.1007/978-3-030-11021-5_29",
+        "arxiv": "",
+        "url": "https://doi.org/10.1007/978-3-030-11021-5_29",
+        "notices": [],
+        "title_sim": 1.0,
+        "author_share": 1.0
+      },
+      "cited": {
+        "type": "json",
+        "title": "VisDrone-VDT2018: The Vision Meets Drone Video Detection and Tracking Challenge Results",
+        "authors": [
+          "P. Zhu",
+          "L. Wen",
+          "D. Du",
+          "X. Bian",
+          "H. Ling",
+          "Q. Hu"
+        ],
+        "year": 2019,
+        "doi": "10.1007/978-3-030-11021-5_29",
+        "arxiv": "",
+        "url": ""
+      },
+      "id_unchecked": false
+    }
+  ]
+}

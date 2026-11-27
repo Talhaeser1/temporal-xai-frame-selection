@@ -1,0 +1,16 @@
+﻿concern,alfa,bravo,charlie,delta,echo
+Rastgele kolda bildirilmeyen test (3) ve doğrulama (2) yakın kopyaları; sızıntı tartışması yanlış kola yönelik,True,True,True,True,True
+"XAI ve rastgele kollar havuz, sınıf ve sahne bakımından denk değil; taşıt düşüşü sahne/sınıf etkisi; 'en somut bulgu' vurgusu yanıltıcı",True,True,True,True,True
+'Yalnızca insan izleri skorlandı' ifadesi kayıtla çelişiyor (25 taşıt izi skorlanmış),True,False,True,True,True
+"Yöntem ayrıntıları (q, maske 114, D/O, huni) revizede çıkarılmış; tekrar üretilebilirlik geriledi",True,True,True,True,True
+"Doğrulanabilir olgular (zaman bloklu bölme, eşit optimizer, taban 66,79) 'doğrulanmadı' diye bırakılmış",True,True,True,True,True
+"Etkin batch yanlış (64, accumulate 32); adım sayısı ve yakınsama karıştırıcı",True,True,True,True,True
+Tek seed; belirsizlik raporlanmamış; bootstrap eklenmeli,True,True,True,True,True
+TV tanılaması döngüsel; küçük nesnede 8x8 ızgara ve D-hata ilişkisi gösterilmemiş; ablasyon yok,True,True,True,True,True
+Nesne tespiti aktif öğrenme literatürü ve özgünlük konumlandırması eksik,False,True,True,False,True
+"Aynı havuzdan eşleşmiş temel çizgi (rastgele, uniform, belirsizlik, core-set) yok",True,True,True,True,True
+Boş DISCUSSION başlığı; SONUÇ zorunlu bölümü alt başlık düzeyinde,False,False,False,True,False
+Tek video ve tek sahne; başlık kapsamı geniş (dış geçerlilik),False,False,False,True,False
+"NMS tekrar test çıktıları kaydedilmemiş; 0,6932 değeri kanıtsız",True,True,True,False,False
+P/R test kümesinde seçilen işlem noktasında; sabit eşik ve kutu ağırlıklı mAP yok,False,True,False,False,False
+"Etiket kaynağı farkı (XAI yeni etiket, rastgele önceden etiketli)",False,False,False,False,True

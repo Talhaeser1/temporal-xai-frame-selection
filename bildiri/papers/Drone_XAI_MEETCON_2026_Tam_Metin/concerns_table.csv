@@ -1,0 +1,15 @@
+concern,alfa,bravo,charlie
+No random/uniform/uncertainty control arm; selection confounded with data quantity and optimizer (default vs AdamW lr 0.001667),True,True,True
+"Single seed, no CIs or paired tests; person mAP rests on 103 instances in 35 correlated test images",True,True,True
+"Exploratory 10-pair control is circular (groups defined by D, outcome TV on same maps); matching-IoU confound 0.609 vs 0.695",True,True,True
+"Post-hoc diagnostic design: first diagnostic discarded, matching thresholds unjustified, pair-sampling procedure unreported",True,True,False
+"Selection produced 529 person / 0 vehicle boxes and vehicle mAP50-95 fell 3.25 pp: method defect, not incidental imbalance",True,True,True
+">=0.80 confidence gate keeps easy frames, opposite of active-learning target",False,True,True
+"No ablation of 0.70/0.30 weights, 8x8 grid, 0.75 s spacing, IoU thresholds (no D-only / O-only)",True,True,True
+"Thin related work (8 refs); no detection-AL, detector-XAI, keyframe-selection or VisDrone comparison; novelty unargued",True,False,True
+"Single video, same-flight split, unspecified buffer; pool frames may be near-duplicates of training frames",True,True,True
+Reproducibility claimed but no code/weights/frame IDs/labels; missing parameters and annotation protocol,True,True,True
+Title/abstract overclaim vs own limitations; annotation-cost savings implied but annotation time not measured,True,True,True
+Camera-motion compensation never ablated; no homography quality report,False,False,True
+Gradient-step mismatch: 200-image run gets 2x optimizer steps at batch 2 / 50 epochs,True,False,False
+No multiplicity control or pre-specified primary metric across six reported metrics,False,True,False
