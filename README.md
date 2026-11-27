@@ -19,6 +19,24 @@ Tek bir drone videosu üzerinde çalışıldı (5 dk 48 sn). Kullanılanlar:
 Karşılaştırma: XAI ile seçilen 100 kare ve rastgele seçilen 100 kare (seed 42). İkisi de sabit, 100 görüntülük bir test setinde değerlendirildi.
 İlk sürümlerde çalışma "aktif öğrenme" olarak çerçevelenmişti; sonra "tek videolu pilot çalışma"ya daraltıldı.
 
+Yöntemin ayrıntıları `bildiri1/BILDIRI_DUZELTILMIS/DEGISIKLIK_RAPORU.md` §1'de:
+- Occlusion XAI: maske 114, 8×8 ızgara, hedef IoU ≥ 0.20.
+- Kamera hareketi telafisi: ORB 1500 öznitelik, oran testi 0.75, RANSAC 3 px (≥ 12 inlier, oran ≥ 0.55), H1280 = S·H640·S⁻¹.
+- Güven kapısı: ≥ 0.80.
+- Seçim: aralık kısıtlı dinamik programlama.
+- Kare akışı: 900 → 499 → 344 → 160 → 100.
+
+## Sonuçlar (düzeltilmiş sürüm; imgsz 1280, seed 42, tek koşu, mAP50-95)
+| Kol | mAP50-95 |
+|---|---|
+| Başlangıç 100 | 66.79 |
+| XAI 200 | 69.17 |
+| Rastgele 200 | 71.68 |
+
+- Rastgele − XAI farkı için bootstrap %95 GA: [0.90; 4.42]. Yani **rastgele seçim XAI'den daha iyi çıktı.**
+- Sızıntılı 17 test karesi çıkarılınca fark 2.51 puandan 1.99 puana iniyor.
+- Kaynağı bulunamayan ≈0.6932 değeri metinden çıkarıldı.
+
 ## Sürüm geçmişi (eskiden yeniye)
 1. `Drone_XAI_MEETCON_2026_Ozet_Bildiri.docx` / `_Tam_Metin.docx`, 5 Kasım 12:29. Özet 826 kelime, tam metin 3112 kelime.
 2. `MEETCON_EGE_BILDIRILER_2026/MEETCON_EGE_5_{OZET_BILDIRI,TAM_METIN}_2026.docx`. 11 kaynak, ortak yazar eklendi, TR ve EN özet var.
