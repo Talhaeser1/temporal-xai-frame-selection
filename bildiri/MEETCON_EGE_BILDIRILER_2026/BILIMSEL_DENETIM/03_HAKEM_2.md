@@ -186,7 +186,7 @@ Bildiri bu senaryoların hiçbirini dışlayacak kanıt sunmuyor. Sayılar kendi
 - Yöntem içeriği "Conceptual Framework" altındaki "Ethical System…" ve "The Concept of Intelligence and AI" başlıkları altına dağılmış (örn. homografi ve 8×8 maskeleme yöntemi). Şablondan kalan başlık adları içerikle uyuşmuyor.
 - Ultralytics sürümü, commit ve pretrained ağırlık adı yok (Jocher & Qiu, 2024 yalnızca genel yazılım atfı).
 - Zhu ve ark. (2018) URL'si kırpılmış görünüyor ("…ECCV2018_W27.py"); doğrulanmalı. Benim tarafımdan doğrulanamadı.
-- Telefon biçimi tam metinde "+90 551 944 48 41", formda "05519444841". Tekdüze yazın. Formda "Öğr. Gör." unvanı var, tam metinde yok.
+- Telefon biçimi tam metinde "+XX XXX XXX XX XX", formda "XXXXXXXXXXX". Tekdüze yazın. Formda "Öğr. Gör." unvanı var, tam metinde yok.
 - Özet kelime sayısı (200–300) yazar tarafından sayılıp doğrulanmalı; İngilizce özet sınıra yakın görünüyor.
 - Özetteki "Precision/Recall" değerleri hangi güven eşiğinde (operating point) verildiyse tabloya not düşün. Metin yalnızca "validation software's chosen operating point" diyor.
 - Videonun yayın/izin durumu bilinmiyor. Yazarlar bunu doğru beyan etmiş, ancak kongreye gönderimde en azından "yayımlanmayacak" ifadesi eklenmeli.

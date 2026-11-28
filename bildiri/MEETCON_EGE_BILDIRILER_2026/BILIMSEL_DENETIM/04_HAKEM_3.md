@@ -84,7 +84,7 @@ Bildiri, tek bir drone videosunda (yaklaşık 5 dk 46 sn) YOLO11n ile insan ve t
 - **Öneri** — Gönderim öncesi: video koşullarını (çözünürlük, irtifa aralığı, sahne) kısaca yazın.
 
 **7. Özet dosyası ile tam metin arasında tutarsızlıklar.**
-- **Sorun** — Özet dosyasında anahtar kelimeler farklı ("açıklanabilir yapay zekâ", "nesne tespiti" vs. tam metinde "XAI", "insan tespiti", "taşıt tespiti"). Özet dosyasında ikinci yazarın telefon numarası "05319522245" iken tam metinde "+90 531 952 22 45"; bu aynı numaradır, ancak yazar bilgisi bloğunda "Öğr. Gör." unvanı yalnızca özet dosyasında var. İkinci yazarın ORCID'i "—". İlk yazar için tam metinde "Kastamonu University, Tosya Vocational School" ile özet dosyasında "Yapay Zekâ Operatörlüğü" yazımı da uyumlu, ancak başlık farklı.
+- **Sorun** — Özet dosyasında anahtar kelimeler farklı ("açıklanabilir yapay zekâ", "nesne tespiti" vs. tam metinde "XAI", "insan tespiti", "taşıt tespiti"). Özet dosyasında ikinci yazarın telefon numarası "XXXXXXXXXXX" iken tam metinde "+XX XXX XXX XX XX"; bu aynı numaradır, ancak yazar bilgisi bloğunda "Öğr. Gör." unvanı yalnızca özet dosyasında var. İkinci yazarın ORCID'i "—". İlk yazar için tam metinde "Kastamonu University, Tosya Vocational School" ile özet dosyasında "Yapay Zekâ Operatörlüğü" yazımı da uyumlu, ancak başlık farklı.
 - **Yer** — Özet başvuru dosyası ve tam metin başlık/anahtar kelime blokları.
 - **Neden önemli** — Aynı çalışmanın iki biçimde farklı konumlandırılması özgünlük iddiasının netliğini zayıflatır.
 - **Tür** — Kesin hata (biçimsel tutarsızlık).

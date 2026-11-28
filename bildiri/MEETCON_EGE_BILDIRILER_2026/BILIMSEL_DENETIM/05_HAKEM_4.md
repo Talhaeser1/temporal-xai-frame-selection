@@ -103,9 +103,9 @@ Bildiri, tek bir drone videosunda YOLO11n ile insan ve taşıt tespiti için ü�
 
 ### Küçük düzeltmeler
 
-- Yazar unvanı tutarsız: özet dosyasında "Öğr. Gör. Muhammed Canhakan Bodur" yazılıyor, aynı dosyadaki tabloda ve tam metinde unvan yok. Talha Eser için hiçbir yerde unvan yok. Özet dosyasında satırlar birleşik görünüyor ("TürkiyeÖğr. Gör.", "05519444841Öğr. Gör."). Bu, metin çıkarımı kaynaklı olabilir ama Word dosyasında doğrulayın.
+- Yazar unvanı tutarsız: özet dosyasında "Öğr. Gör. Muhammed Canhakan Bodur" yazılıyor, aynı dosyadaki tabloda ve tam metinde unvan yok. Talha Eser için hiçbir yerde unvan yok. Özet dosyasında satırlar birleşik görünüyor ("TürkiyeÖğr. Gör.", "XXXXXXXXXXXÖğr. Gör."). Bu, metin çıkarımı kaynaklı olabilir ama Word dosyasında doğrulayın.
 - Muhammed Canhakan Bodur'un uzmanlık alanı olarak "Yapay Zekâ Operatörlüğü eğitimi" yazılmış; bu bir alan değil, eğitim adı.
-- Telefon formatı iki dosyada farklı (+90 551 944 48 41 ve 05519444841); kabul edilebilir ama tek biçim seçilebilir.
+- Telefon formatı iki dosyada farklı (+XX XXX XXX XX XX ve XXXXXXXXXXX); kabul edilebilir ama tek biçim seçilebilir.
 - Tam metin başlığının Türkçe karşılığı tam metinde görünmüyor; özet dosyasındakiyle eşleştirin.
 - Video süresi: 10.416 kare / 29,97 kare/sn ≈ 347,5 sn, yani ≈ 5 dk 47–48 sn. Metinde "yaklaşık 5 dk 46 sn" yazıyor; küçük sapma, düzeltin veya "yaklaşık 5 dk 47 sn" yazın.
 - Özet kelime sayısı bu çıkarımdan kesin sayılmadı; 200–300 aralığında görünüyor, ancak yazarlar iki dildeki özeti yeniden saymalı. Özet çok sayıda sayısal değer taşıyor; okunabilirliği artırmak için bazı P/R değerleri özetten çıkarılabilir.
